@@ -1,0 +1,254 @@
+# RETAIL SALES ANALYSIS
+
+**Project Documentation**
+
+**Tools:** PostgreSQL | Power BI | SQL
+
+---
+
+## 1. Introduction
+
+Retail Sales Analysis is a data analytics project based on the Superstore retail dataset.
+
+The project aims to analyze retail business performance through sales, profit, customer, product, category, and regional data.
+
+PostgreSQL is used for data exploration, data quality checks, and business analysis. Power BI is used to present the results through interactive dashboards.
+
+The project demonstrates an end-to-end analytical workflow, from working with structured data to preparing business-focused visual reports.
+
+## 2. Project Objectives
+
+The main objectives are:
+
+- Analyze overall retail sales and profitability.
+- Understand regional sales performance.
+- Identify high-performing and low-performing products.
+- Evaluate category and subcategory performance.
+- Analyze customer purchasing behavior.
+- Understand customer segment contributions.
+- Examine monthly, quarterly, and yearly sales trends.
+- Prepare SQL views for Power BI reporting.
+
+## 3. Dataset Description
+
+The project uses the Superstore dataset.
+
+The original table structure contains 21 columns.
+
+### Dataset Fields
+
+| Column | Description |
+|---|---|
+| row_id | Row identifier |
+| order_id | Unique order identifier |
+| order_date | Date when the order was placed |
+| ship_date | Date when the order was shipped |
+| ship_mode | Shipping method |
+| customer_id | Customer identifier |
+| customer_name | Customer name |
+| segment | Customer segment |
+| country | Country |
+| city | City |
+| state | State |
+| postal_code | Postal code |
+| region | Sales region |
+| product_id | Product identifier |
+| category | Product category |
+| sub_category | Product subcategory |
+| product_name | Product name |
+| sales | Sales amount |
+| quantity | Quantity sold |
+| discount | Discount applied |
+| profit | Profit earned |
+
+During the SQL cleanup stage, row_id and postal_code were removed from the working table.
+
+## 4. Tools and Technologies
+
+### PostgreSQL
+
+Used for:
+- Table creation and data exploration.
+- Checking missing values and duplicate records.
+- Calculating business KPIs.
+- Regional, product, customer, and time-based analysis.
+- Applying CTEs and window functions.
+- Creating SQL views.
+
+### Power BI
+
+Used for:
+- Connecting to PostgreSQL.
+- Working with SQL view data.
+- Creating interactive report pages.
+- Presenting business performance through visualizations.
+
+### SQL
+
+SQL techniques used:
+- SELECT and WHERE
+- GROUP BY and ORDER BY
+- Aggregate functions
+- DISTINCT
+- COUNT, SUM, AVG, ROUND
+- CASE/FILTER expressions where applicable
+- CTEs
+- RANK()
+- DENSE_RANK()
+- CREATE VIEW
+
+## 5. Data Exploration and Quality Checks
+
+The initial SQL analysis included:
+
+1. Checking the total number of records.
+2. Checking the number of columns.
+3. Reviewing column names and data types.
+4. Checking missing values in important fields.
+5. Identifying duplicate order IDs.
+6. Checking completely duplicated records.
+7. Exploring distinct country values.
+
+These checks help understand the dataset structure and identify possible data-quality issues.
+
+## 6. SQL Business Analysis
+
+### 6.1 Key Performance Indicators
+
+The following KPIs were calculated:
+
+- Total Orders
+- Total Sales
+- Total Profit
+- Total Customers
+- Average Order Value (AOV)
+- Average Profit per Order
+- Profit Margin
+
+### 6.2 Regional Analysis
+
+Analyzed:
+- Total sales by region.
+- Total profit by region.
+- Regional performance comparison.
+
+### 6.3 Category and Subcategory Analysis
+
+Analyzed:
+- Sales by category.
+- Profit by category.
+- Sales by subcategory.
+- Average discount by category.
+
+### 6.4 Product Analysis
+
+Analyzed:
+- Top 10 products by sales.
+- Top 10 products by profit.
+- 10 products with the lowest profit.
+- Product sales ranking.
+
+### 6.5 Time-Based Analysis
+
+Analyzed:
+- Monthly sales.
+- Monthly profit.
+- Yearly sales.
+- Quarterly sales.
+
+### 6.6 Customer and Segment Analysis
+
+Analyzed:
+- Sales and profit by customer segment.
+- Top 10 customers by sales.
+- Customer-level sales and profit performance.
+
+## 7. Advanced SQL Techniques
+
+### Common Table Expressions (CTEs)
+
+A CTE was used to identify the top five products based on total sales.
+
+### RANK()
+
+Used to rank products based on their total sales.
+
+### DENSE_RANK()
+
+Used to rank products without gaps between ranking values when ties occur.
+
+These techniques demonstrate the use of advanced SQL for analytical tasks.
+
+## 8. SQL Views for Power BI
+
+Five PostgreSQL views were created.
+
+| View | Description |
+|---|---|
+| vw_sales_summary | Overall sales, profit, orders, customers, AOV, and profit margin |
+| vw_region_performance | Sales and profit by region |
+| vw_category_performance | Sales and profit by category |
+| vw_customer_summary | Customer-level orders, sales, and profit |
+| vw_monthly_sales | Monthly sales and profit by year and month |
+
+These views provide structured analytical data for Power BI.
+
+## 9. Power BI Dashboard Structure
+
+The Power BI report contains three pages.
+
+### Page 1: Executive Sales Dashboard
+
+Provides a high-level overview of retail business performance.
+
+### Page 2: Sales Analysis Dashboard
+
+Focuses on analyzing sales and profitability across business dimensions.
+
+### Page 3: Customer Analytics Dashboard
+
+Focuses on customer performance and customer segment analysis.
+
+## 10. Project Workflow
+
+The project followed this workflow:
+
+1. Dataset understanding.
+2. PostgreSQL table creation.
+3. Data exploration.
+4. Data quality checks.
+5. SQL business analysis.
+6. Advanced SQL analysis.
+7. Creation of analytical SQL views.
+8. PostgreSQL connection with Power BI.
+9. Dashboard development.
+10. Project organization and GitHub documentation.
+
+## 11. Key Learning Outcomes
+
+Through this project, practical experience was gained in:
+
+- Working with structured retail datasets.
+- Performing data-quality checks.
+- Writing analytical SQL queries.
+- Calculating business KPIs.
+- Using CTEs and window functions.
+- Creating reusable SQL views.
+- Connecting PostgreSQL with Power BI.
+- Building business-focused dashboards.
+- Organizing analytics projects for GitHub.
+
+## 12. Conclusion
+
+This project demonstrates the application of SQL and Power BI in retail business analysis.
+
+PostgreSQL was used to explore and analyze the Superstore dataset, while Power BI was used to present the analysis through three dashboard pages.
+
+The project provides practical experience in data exploration, analytical querying, KPI calculation, and business reporting.
+
+---
+
+**Project Category:** Data Analytics
+
+**Technologies:** PostgreSQL, SQL, Power BI
+
